@@ -1,0 +1,76 @@
+# Customer Churn Prediction Using Machine Learning
+
+## Project Overview
+This project predicts whether a bank customer is likely to leave the bank using machine learning classification algorithms.
+
+The goal is to identify customers who may churn and help banks take preventive actions to improve customer retention.
+
+## Dataset
+- Dataset: Churn_Modelling.csv
+- Total Records: 10,000
+- Original Features: 14
+- Target Variable: `Exited`
+  - 0 = Customer stayed
+  - 1 = Customer exited
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+
+## Project Workflow
+1. Data collection
+2. Data understanding and inspection
+3. Data cleaning
+4. Exploratory Data Analysis (EDA)
+5. Data preprocessing
+6. Categorical feature encoding
+7. Train-test splitting
+8. Feature scaling
+9. Model training
+10. Model evaluation
+11. Feature importance analysis
+12. Model comparison
+13. Model saving
+
+## Machine Learning Algorithms
+- Logistic Regression
+- Random Forest Classifier
+- Gradient Boosting Classifier
+
+## Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 80.8% |
+| Random Forest | 86.4% |
+| Gradient Boosting | 87.0% |
+
+Gradient Boosting achieved the highest accuracy among the three tested models.
+
+## Important Features
+The most influential features according to the Gradient Boosting model were:
+1. Age
+2. NumOfProducts
+3. IsActiveMember
+4. Balance
+5. Geography_Germany
+
+## Model Saving
+The trained model and scaler were saved using Joblib:
+- `churn_model.pkl`
+- `scaler.pkl`
+
+## Conclusion
+This project demonstrates how machine learning can be used to predict customer churn. Among the three tested algorithms, Gradient Boosting achieved the best accuracy of 87%.
+
+The predictions can help businesses identify customers at risk of leaving and plan customer-retention strategies.
+
+## Author
+Nivedita Kathane
+
+B.Tech Computer Science Engineering (AIML)
